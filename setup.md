@@ -8,4 +8,4 @@ Reading config file '/home/rajkishore/Documents/raj-kishore/bins/yt-projects-1/p
  Error  Either connection "url" or "host", "database" are required for PostgreSQL database connection
 
 
- 
+  Soln: The issue is that ENV.DATABASE_URL is undefined when drizzle-kit runs. The .env file location needs to be in the backend root directory (not src/.env). Let me check where your .env file is:
